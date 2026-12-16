@@ -19,7 +19,7 @@ This repository documents the team's planning, requirements analysis, UML modeli
 
 ## Project Documentation
 
-The project is organized into three main documentation phases. The filenames below are based on the team's supplied artifacts; **folder paths and names may differ in the GitHub repository**.
+The project is organized into three main documentation phases.
 
 ### 1. Project Plan
 
