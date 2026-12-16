@@ -1,0 +1,553 @@
+<mxfile host="Electron" agent="Copilot">
+  <diagram id="spotify-classes" name="Analysis Class Diagram">
+    <mxGraphModel dx="2126" dy="1746" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2250" pageHeight="1650" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Playlist" parent="1" style="swimlane;html=1;startSize=36;horizontal=1;rounded=0;container=1;collapsible=0;fillColor=#1766B3;swimlaneFillColor=#F0F5FC;strokeColor=#08458C;strokeWidth=2;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;whiteSpace=wrap;" value="Playlist" vertex="1">
+          <mxGeometry height="335" width="245" x="480" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Playlist_a0" parent="Playlist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- playlistName : String" vertex="1">
+          <mxGeometry height="22" width="242" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="Playlist_a1" parent="Playlist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- isPublic : boolean" vertex="1">
+          <mxGeometry height="22" width="242" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Playlist_a2" parent="Playlist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- displayOrder : int" vertex="1">
+          <mxGeometry height="22" width="242" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Playlist_a3" parent="Playlist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- sourcePlatform : String" vertex="1">
+          <mxGeometry height="22" width="242" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="Playlist_a4" parent="Playlist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- tracks : Track[]" vertex="1">
+          <mxGeometry height="22" width="242" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="Playlist_sep" parent="Playlist" style="line;strokeWidth=1;strokeColor=#08458C;" value="" vertex="1">
+          <mxGeometry height="1" width="245" y="152" as="geometry" />
+        </mxCell>
+        <mxCell id="Playlist_m0" parent="Playlist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ Playlist()" vertex="1">
+          <mxGeometry height="22" width="242" y="157" as="geometry" />
+        </mxCell>
+        <mxCell id="Playlist_m1" parent="Playlist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ createPlaylist()" vertex="1">
+          <mxGeometry height="22" width="242" y="179" as="geometry" />
+        </mxCell>
+        <mxCell id="Playlist_m2" parent="Playlist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ updatePlaylist()" vertex="1">
+          <mxGeometry height="22" width="242" y="201" as="geometry" />
+        </mxCell>
+        <mxCell id="Playlist_m3" parent="Playlist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ deletePlaylist()" vertex="1">
+          <mxGeometry height="22" width="242" y="223" as="geometry" />
+        </mxCell>
+        <mxCell id="Playlist_m4" parent="Playlist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ getPlaylist()" vertex="1">
+          <mxGeometry height="22" width="242" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-41" parent="Playlist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ addTrack()" vertex="1">
+          <mxGeometry height="22" width="242" y="267" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-42" parent="Playlist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ removeTrack()" vertex="1">
+          <mxGeometry height="22" width="242" y="289" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-43" parent="Playlist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ importPlaylist()" vertex="1">
+          <mxGeometry height="22" width="242" y="311" as="geometry" />
+        </mxCell>
+        <mxCell id="Account" parent="1" style="swimlane;html=1;startSize=36;horizontal=1;rounded=0;container=1;collapsible=0;fillColor=#1766B3;swimlaneFillColor=#F0F5FC;strokeColor=#08458C;strokeWidth=2;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;whiteSpace=wrap;" value="Account" vertex="1">
+          <mxGeometry height="233" width="270" x="880" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Account_a0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- email : String" vertex="1">
+          <mxGeometry height="22" width="267" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="Account_a1" parent="Account" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- passwordHash : String" vertex="1">
+          <mxGeometry height="22" width="267" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Account_a2" parent="Account" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- username : String" vertex="1">
+          <mxGeometry height="22" width="267" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Account_a3" parent="Account" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- appleMusicLinked : boolean" vertex="1">
+          <mxGeometry height="22" width="267" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="Account_sep" parent="Account" style="line;strokeWidth=1;strokeColor=#08458C;" value="" vertex="1">
+          <mxGeometry height="1" width="270" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Account_m0" parent="Account" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ Account()" vertex="1">
+          <mxGeometry height="22" width="267" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="Account_m1" parent="Account" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ deleteAccount()" vertex="1">
+          <mxGeometry height="22" width="267" y="157" as="geometry" />
+        </mxCell>
+        <mxCell id="Account_m2" parent="Account" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ updateAccount()" vertex="1">
+          <mxGeometry height="22" width="267" y="179" as="geometry" />
+        </mxCell>
+        <mxCell id="Account_m3" parent="Account" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ getAccount()" vertex="1">
+          <mxGeometry height="22" width="267" y="201" as="geometry" />
+        </mxCell>
+        <mxCell id="StatTracker" parent="1" style="swimlane;html=1;startSize=36;horizontal=1;rounded=0;container=1;collapsible=0;fillColor=#1766B3;swimlaneFillColor=#F0F5FC;strokeColor=#08458C;strokeWidth=2;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;whiteSpace=wrap;" value="StatTracker" vertex="1">
+          <mxGeometry height="359" width="282" x="1300" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="StatTracker_a0" parent="StatTracker" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- timeFrameFilter : String" vertex="1">
+          <mxGeometry height="22" width="282" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="StatTracker_a1" parent="StatTracker" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- customStartDate : Date" vertex="1">
+          <mxGeometry height="22" width="282" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="StatTracker_a2" parent="StatTracker" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- customEndDate : Date" vertex="1">
+          <mxGeometry height="22" width="282" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="StatTracker_a3" parent="StatTracker" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- trackStats : EntityStat[]" vertex="1">
+          <mxGeometry height="22" width="282" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="StatTracker_a4" parent="StatTracker" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- artistStats : EntityStat[]" vertex="1">
+          <mxGeometry height="22" width="282" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="StatTracker_a5" parent="StatTracker" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- albumStats : EntityStat[]" vertex="1">
+          <mxGeometry height="22" width="282" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="StatTracker_a6" parent="StatTracker" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- genreStats : GenreStat[]" vertex="1">
+          <mxGeometry height="22" width="282" y="192" as="geometry" />
+        </mxCell>
+        <mxCell id="StatTracker_sep" parent="StatTracker" style="line;strokeWidth=1;strokeColor=#08458C;" value="" vertex="1">
+          <mxGeometry height="1" width="282" y="214" as="geometry" />
+        </mxCell>
+        <mxCell id="StatTracker_m0" parent="StatTracker" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ StatTracker()" vertex="1">
+          <mxGeometry height="22" width="282" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="StatTracker_m1" parent="StatTracker" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ getStats()" vertex="1">
+          <mxGeometry height="22" width="282" y="242" as="geometry" />
+        </mxCell>
+        <mxCell id="StatTracker_m2" parent="StatTracker" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ selectCategory()" vertex="1">
+          <mxGeometry height="22" width="282" y="264" as="geometry" />
+        </mxCell>
+        <mxCell id="StatTracker_m3" parent="StatTracker" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ filterByTimeFrame()" vertex="1">
+          <mxGeometry height="22" width="282" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-4" parent="StatTracker" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ getDetailedStats()" vertex="1">
+          <mxGeometry height="22" width="282" y="308" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-5" parent="StatTracker" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ displayStats()" vertex="1">
+          <mxGeometry height="22" width="282" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-22" parent="StatTracker" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- selectedCategory : String" vertex="1">
+          <mxGeometry height="22" width="282" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="HomePage" parent="1" style="swimlane;html=1;startSize=36;horizontal=1;rounded=0;container=1;collapsible=0;fillColor=#1766B3;swimlaneFillColor=#F0F5FC;strokeColor=#08458C;strokeWidth=2;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;whiteSpace=wrap;" value="HomePage" vertex="1">
+          <mxGeometry height="189" width="267" x="1730" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="HomePage_a0" parent="HomePage" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- categories : HomeCategory[]" vertex="1">
+          <mxGeometry height="22" width="267" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="HomePage_sep" parent="HomePage" style="line;strokeWidth=1;strokeColor=#08458C;" value="" vertex="1">
+          <mxGeometry height="1" width="264" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="HomePage_m0" parent="HomePage" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ HomePage()" vertex="1">
+          <mxGeometry height="22" width="267" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="HomePage_m1" parent="HomePage" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ getHomePage()" vertex="1">
+          <mxGeometry height="22" width="267" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="HomePage_m2" parent="HomePage" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ updateHomePage()" vertex="1">
+          <mxGeometry height="22" width="267" y="113" as="geometry" />
+        </mxCell>
+        <mxCell id="HomePage_m3" parent="HomePage" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ displayHomePage()" vertex="1">
+          <mxGeometry height="22" width="267" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-26" parent="HomePage" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ reorderCategories()" vertex="1">
+          <mxGeometry height="22" width="267" y="157" as="geometry" />
+        </mxCell>
+        <mxCell id="Track" parent="1" style="swimlane;html=1;startSize=36;horizontal=1;rounded=0;container=1;collapsible=0;fillColor=#1766B3;swimlaneFillColor=#F0F5FC;strokeColor=#08458C;strokeWidth=2;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;whiteSpace=wrap;" value="Track" vertex="1">
+          <mxGeometry height="250" width="245" x="480" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="Track_a0" parent="Track" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- title : String" vertex="1">
+          <mxGeometry height="22" width="242" y="61" as="geometry" />
+        </mxCell>
+        <mxCell id="Track_a1" parent="Track" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- artist : Artist" vertex="1">
+          <mxGeometry height="22" width="242" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="Track_a2" parent="Track" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- album : Album" vertex="1">
+          <mxGeometry height="22" width="242" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="Track_a3" parent="Track" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- genre : String" vertex="1">
+          <mxGeometry height="22" width="242" y="127" as="geometry" />
+        </mxCell>
+        <mxCell id="Track_a4" parent="Track" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- releaseDate : Date" vertex="1">
+          <mxGeometry height="22" width="242" y="149" as="geometry" />
+        </mxCell>
+        <mxCell id="Track_a5" parent="Track" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- duration : int" vertex="1">
+          <mxGeometry height="22" width="242" y="171" as="geometry" />
+        </mxCell>
+        <mxCell id="Track_sep" parent="Track" style="line;strokeWidth=1;strokeColor=#08458C;" value="" vertex="1">
+          <mxGeometry height="1" width="245" y="197" as="geometry" />
+        </mxCell>
+        <mxCell id="Track_m0" parent="Track" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ Track()" vertex="1">
+          <mxGeometry height="22" width="242" y="202" as="geometry" />
+        </mxCell>
+        <mxCell id="Track_m1" parent="Track" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ getTrack()" vertex="1">
+          <mxGeometry height="22" width="242" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-44" parent="Track" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- trackId : String" vertex="1">
+          <mxGeometry height="22" width="242" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile" parent="1" style="swimlane;html=1;startSize=36;horizontal=1;rounded=0;container=1;collapsible=0;fillColor=#1766B3;swimlaneFillColor=#F0F5FC;strokeColor=#08458C;strokeWidth=2;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;whiteSpace=wrap;" value="Profile" vertex="1">
+          <mxGeometry height="543" width="270" x="880" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_a0" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- displayName : String" vertex="1">
+          <mxGeometry height="22" width="267" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_a1" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- totalStreams : int" vertex="1">
+          <mxGeometry height="22" width="267" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_a2" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- totalMinutesStreamed : int" vertex="1">
+          <mxGeometry height="22" width="267" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_a3" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- uniqueTracksCount : int" vertex="1">
+          <mxGeometry height="22" width="267" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_a4" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- uniqueArtistsCount : int" vertex="1">
+          <mxGeometry height="22" width="267" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_a5" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- uniqueAlbumsCount : int" vertex="1">
+          <mxGeometry height="22" width="267" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_a6" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- favoriteTracks : Track[]" vertex="1">
+          <mxGeometry height="22" width="267" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_a7" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- favoriteArtists : Artist[]" vertex="1">
+          <mxGeometry height="22" width="267" y="192" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_a8" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- favoriteAlbums : Album[]" vertex="1">
+          <mxGeometry height="22" width="267" y="214" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_a9" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- recentlyPlayed : Track[]" vertex="1">
+          <mxGeometry height="22" width="267" y="236" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_a10" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- publicPlaylists : Playlist[]" vertex="1">
+          <mxGeometry height="22" width="267" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_a11" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- visibleCategories : String[]" vertex="1">
+          <mxGeometry height="22" width="267" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_a12" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- sharedStats : String[]" vertex="1">
+          <mxGeometry height="22" width="267" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_sep" parent="Profile" style="line;strokeWidth=1;strokeColor=#08458C;" value="" vertex="1">
+          <mxGeometry height="1" width="270" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_m0" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ Profile()" vertex="1">
+          <mxGeometry height="22" width="267" y="333" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_m1" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ deleteProfile()" vertex="1">
+          <mxGeometry height="22" width="267" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_m2" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ updateProfile()" vertex="1">
+          <mxGeometry height="22" width="267" y="377" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_m3" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ getProfile()" vertex="1">
+          <mxGeometry height="22" width="267" y="399" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_m4" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ displayProfile()" vertex="1">
+          <mxGeometry height="22" width="267" y="421" as="geometry" />
+        </mxCell>
+        <mxCell id="Profile_m5" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ setFavorites()" vertex="1">
+          <mxGeometry height="22" width="267" y="443" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-1" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ reorderPlaylists()" vertex="1">
+          <mxGeometry height="22" width="267" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-2" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ updateSharedStats()" vertex="1">
+          <mxGeometry height="22" width="267" y="487" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-3" parent="Profile" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ updateCategoryVisibility()" vertex="1">
+          <mxGeometry height="22" width="267" y="508" as="geometry" />
+        </mxCell>
+        <mxCell id="EntityStat" parent="1" style="swimlane;html=1;startSize=36;horizontal=1;rounded=0;container=1;collapsible=0;fillColor=#1766B3;swimlaneFillColor=#F0F5FC;strokeColor=#08458C;strokeWidth=2;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;whiteSpace=wrap;" value="EntityStat" vertex="1">
+          <mxGeometry height="318" width="282" x="1300" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="EntityStat_a0" parent="EntityStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- streamCount : int" vertex="1">
+          <mxGeometry height="22" width="274" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="EntityStat_a1" parent="EntityStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- minutesStreamed : int" vertex="1">
+          <mxGeometry height="22" width="274" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EntityStat_a2" parent="EntityStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- firstDateStreamed : Date" vertex="1">
+          <mxGeometry height="22" width="274" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="EntityStat_a3" parent="EntityStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- lastDateStreamed : Date" vertex="1">
+          <mxGeometry height="22" width="274" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="EntityStat_a4" parent="EntityStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- rankedPlacement : int" vertex="1">
+          <mxGeometry height="22" width="274" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="EntityStat_a5" parent="EntityStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- topTracks : Track[]" vertex="1">
+          <mxGeometry height="22" width="274" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="EntityStat_a6" parent="EntityStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- topAlbums : Album[]" vertex="1">
+          <mxGeometry height="22" width="274" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="EntityStat_a7" parent="EntityStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- topArtists : Artist[]" vertex="1">
+          <mxGeometry height="22" width="274" y="192" as="geometry" />
+        </mxCell>
+        <mxCell id="EntityStat_sep" parent="EntityStat" style="line;strokeWidth=1;strokeColor=#08458C;" value="" vertex="1">
+          <mxGeometry height="1" width="277" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="EntityStat_m0" parent="EntityStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ EntityStat()" vertex="1">
+          <mxGeometry height="22" width="274" y="223" as="geometry" />
+        </mxCell>
+        <mxCell id="EntityStat_m1" parent="EntityStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ getEntityStat()" vertex="1">
+          <mxGeometry height="22" width="274" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="EntityStat_m2" parent="EntityStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ updateEntityStat()" vertex="1">
+          <mxGeometry height="22" width="274" y="267" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-6" parent="EntityStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ getTopItems()" vertex="1">
+          <mxGeometry height="22" width="274" y="289" as="geometry" />
+        </mxCell>
+        <mxCell id="HomeCategory" parent="1" style="swimlane;html=1;startSize=36;horizontal=1;rounded=0;container=1;collapsible=0;fillColor=#1766B3;swimlaneFillColor=#F0F5FC;strokeColor=#08458C;strokeWidth=2;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;whiteSpace=wrap;" value="HomeCategory" vertex="1">
+          <mxGeometry height="255" width="267" x="1730" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="HomeCategory_a0" parent="HomeCategory" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- categoryName : String" vertex="1">
+          <mxGeometry height="22" width="264" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="HomeCategory_a1" parent="HomeCategory" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- isPinned : boolean" vertex="1">
+          <mxGeometry height="22" width="264" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="HomeCategory_a2" parent="HomeCategory" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- displayOrder : int" vertex="1">
+          <mxGeometry height="22" width="264" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="HomeCategory_a3" parent="HomeCategory" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- contentItems : String[]" vertex="1">
+          <mxGeometry height="22" width="264" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="HomeCategory_sep" parent="HomeCategory" style="line;strokeWidth=1;strokeColor=#08458C;" value="" vertex="1">
+          <mxGeometry height="1" width="267" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="HomeCategory_m0" parent="HomeCategory" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ HomeCategory()" vertex="1">
+          <mxGeometry height="22" width="264" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="HomeCategory_m1" parent="HomeCategory" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ pinCategory()" vertex="1">
+          <mxGeometry height="22" width="264" y="157" as="geometry" />
+        </mxCell>
+        <mxCell id="HomeCategory_m2" parent="HomeCategory" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ unpinCategory()" vertex="1">
+          <mxGeometry height="22" width="264" y="179" as="geometry" />
+        </mxCell>
+        <mxCell id="HomeCategory_m3" parent="HomeCategory" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ refreshCategory()" vertex="1">
+          <mxGeometry height="22" width="264" y="201" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-27" parent="HomeCategory" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ getHomeCategory()" vertex="1">
+          <mxGeometry height="22" width="264" y="223" as="geometry" />
+        </mxCell>
+        <mxCell id="Artist" parent="1" style="swimlane;html=1;startSize=36;horizontal=1;rounded=0;container=1;collapsible=0;fillColor=#1766B3;swimlaneFillColor=#F0F5FC;strokeColor=#08458C;strokeWidth=2;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;whiteSpace=wrap;" value="Artist" vertex="1">
+          <mxGeometry height="145" width="245" x="480" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="Artist_a0" parent="Artist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- name : String" vertex="1">
+          <mxGeometry height="22" width="242" y="61" as="geometry" />
+        </mxCell>
+        <mxCell id="Artist_sep" parent="Artist" style="line;strokeWidth=1;strokeColor=#08458C;" value="" vertex="1">
+          <mxGeometry height="1" width="245" y="87" as="geometry" />
+        </mxCell>
+        <mxCell id="Artist_m0" parent="Artist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ Artist()" vertex="1">
+          <mxGeometry height="22" width="242" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="Artist_m1" parent="Artist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ getArtist()" vertex="1">
+          <mxGeometry height="22" width="242" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-50" parent="Artist" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- artistId : String" vertex="1">
+          <mxGeometry height="22" width="242" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="Album" parent="1" style="swimlane;html=1;startSize=36;horizontal=1;rounded=0;container=1;collapsible=0;fillColor=#1766B3;swimlaneFillColor=#F0F5FC;strokeColor=#08458C;strokeWidth=2;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;whiteSpace=wrap;" value="Album" vertex="1">
+          <mxGeometry height="190" width="245" x="480" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="Album_a0" parent="Album" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- artist : Artist" vertex="1">
+          <mxGeometry height="22" width="242" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Album_a1" parent="Album" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- releaseDate : Date" vertex="1">
+          <mxGeometry height="22" width="242" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="Album_sep" parent="Album" style="line;strokeWidth=1;strokeColor=#08458C;" value="" vertex="1">
+          <mxGeometry height="1" width="245" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Album_m0" parent="Album" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ Album()" vertex="1">
+          <mxGeometry height="22" width="242" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="Album_m1" parent="Album" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ getAlbum()" vertex="1">
+          <mxGeometry height="22" width="242" y="157" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-51" parent="Album" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- albumId : String" vertex="1">
+          <mxGeometry height="22" width="242" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-52" parent="Album" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- title : String" vertex="1">
+          <mxGeometry height="22" width="242" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="DiscoveryMode" parent="1" style="swimlane;html=1;startSize=36;horizontal=1;rounded=0;container=1;collapsible=0;fillColor=#1766B3;swimlaneFillColor=#F0F5FC;strokeColor=#08458C;strokeWidth=2;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;whiteSpace=wrap;" value="DiscoveryMode" vertex="1">
+          <mxGeometry height="412" width="270" x="80" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="DiscoveryMode_a0" parent="DiscoveryMode" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- playlistSize : int" vertex="1">
+          <mxGeometry height="22" width="267" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="DiscoveryMode_a1" parent="DiscoveryMode" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- unheardOnly : boolean" vertex="1">
+          <mxGeometry height="22" width="267" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="DiscoveryMode_a2" parent="DiscoveryMode" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- seedArtists : Artist[]" vertex="1">
+          <mxGeometry height="22" width="267" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="DiscoveryMode_a3" parent="DiscoveryMode" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- seedGenres : String[]" vertex="1">
+          <mxGeometry height="22" width="267" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="DiscoveryMode_a4" parent="DiscoveryMode" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- releaseTimeframe : String" vertex="1">
+          <mxGeometry height="22" width="267" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="DiscoveryMode_sep" parent="DiscoveryMode" style="line;strokeWidth=1;strokeColor=#08458C;" value="" vertex="1">
+          <mxGeometry height="1" width="270" y="174" as="geometry" />
+        </mxCell>
+        <mxCell id="DiscoveryMode_m0" parent="DiscoveryMode" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ DiscoveryMode()" vertex="1">
+          <mxGeometry height="22" width="267" y="179" as="geometry" />
+        </mxCell>
+        <mxCell id="DiscoveryMode_m1" parent="DiscoveryMode" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ updateDiscoverySettings()" vertex="1">
+          <mxGeometry height="22" width="267" y="201" as="geometry" />
+        </mxCell>
+        <mxCell id="DiscoveryMode_m2" parent="DiscoveryMode" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ getDiscoverySettings()" vertex="1">
+          <mxGeometry height="22" width="267" y="223" as="geometry" />
+        </mxCell>
+        <mxCell id="DiscoveryMode_m3" parent="DiscoveryMode" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ setPlaylistSize()" vertex="1">
+          <mxGeometry height="22" width="267" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-29" parent="DiscoveryMode" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ setUnheardOnly()" vertex="1">
+          <mxGeometry height="22" width="267" y="267" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-30" parent="DiscoveryMode" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ setDiscoveryFilters()" vertex="1">
+          <mxGeometry height="22" width="267" y="289" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-31" parent="DiscoveryMode" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ generateDiscoverWeekly()" vertex="1">
+          <mxGeometry height="22" width="267" y="311" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-40" parent="DiscoveryMode" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- includeSimilarArtists : boolean" vertex="1">
+          <mxGeometry height="22" width="267" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" edge="1" parent="1" source="Playlist" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeColor=#23364D;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Track" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0label0" connectable="0" parent="edge0" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="0..*" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="-0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0label1" connectable="0" parent="edge0" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="0..*" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" edge="1" parent="1" source="Account" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeColor=#23364D;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Profile" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1label0" connectable="0" parent="edge1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="-0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1label1" connectable="0" parent="edge1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" source="Profile" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeColor=#23364D;strokeWidth=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Track" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2label0" connectable="0" parent="edge2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="0..*" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="-0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2label1" connectable="0" parent="edge2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="0..*" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" source="Profile" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeColor=#23364D;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="EntityStat" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3label0" connectable="0" parent="edge3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="0..*" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="-0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3label1" connectable="0" parent="edge3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="0..*" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" edge="1" parent="1" source="HomePage" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeColor=#23364D;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="HomeCategory" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6label0" connectable="0" parent="edge6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="-0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6label1" connectable="0" parent="edge6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="0..*" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" edge="1" parent="1" source="Track" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeColor=#23364D;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Artist" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7label0" connectable="0" parent="edge7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="0..*" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="-0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7label1" connectable="0" parent="edge7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" edge="1" parent="1" source="Artist" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeColor=#23364D;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Album" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8label0" connectable="0" parent="edge8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="-0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8label1" connectable="0" parent="edge8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="0..*" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="GenreStat" parent="1" style="swimlane;html=1;startSize=36;horizontal=1;rounded=0;container=1;collapsible=0;fillColor=#1766B3;swimlaneFillColor=#F0F5FC;strokeColor=#08458C;strokeWidth=2;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;whiteSpace=wrap;" value="GenreStat" vertex="1">
+          <mxGeometry height="189" width="282" x="1300" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="GenreStat_a0" parent="GenreStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- genreName : String" vertex="1">
+          <mxGeometry height="22" width="270" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="GenreStat_a1" parent="GenreStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- streamCount : int" vertex="1">
+          <mxGeometry height="22" width="270" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GenreStat_a2" parent="GenreStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="- minutesStreamed : int" vertex="1">
+          <mxGeometry height="22" width="270" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="GenreStat_sep" parent="GenreStat" style="line;strokeWidth=1;strokeColor=#08458C;" value="" vertex="1">
+          <mxGeometry height="1" width="273" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="GenreStat_m0" parent="GenreStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ GenreStat()" vertex="1">
+          <mxGeometry height="22" width="270" y="113" as="geometry" />
+        </mxCell>
+        <mxCell id="GenreStat_m1" parent="GenreStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ getGenreStat()" vertex="1">
+          <mxGeometry height="22" width="270" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="GenreStat_m2" parent="GenreStat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;fontFamily=Arial;fontSize=15;fontColor=#063A7C;spacingLeft=8;" value="+ updateGenreStat()" vertex="1">
+          <mxGeometry height="22" width="270" y="157" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-12" edge="1" parent="1" source="StatTracker" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeColor=#23364D;strokeWidth=2;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="EntityStat" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-13" connectable="0" parent="u8SQ1I_t5Gfh0Bz0RL6I-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="-0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-14" connectable="0" parent="u8SQ1I_t5Gfh0Bz0RL6I-12" style="edgeLabel;html=1;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="0..*" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-15" edge="1" parent="1" source="StatTracker" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeColor=#23364D;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="GenreStat" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-24" connectable="0" parent="u8SQ1I_t5Gfh0Bz0RL6I-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="-0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-25" connectable="0" parent="u8SQ1I_t5Gfh0Bz0RL6I-15" style="edgeLabel;html=1;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="0..*" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-34" edge="1" parent="1" source="DiscoveryMode" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeColor=#23364D;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Playlist" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-35" connectable="0" parent="u8SQ1I_t5Gfh0Bz0RL6I-34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="1" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="-0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="u8SQ1I_t5Gfh0Bz0RL6I-36" connectable="0" parent="u8SQ1I_t5Gfh0Bz0RL6I-34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="0..*" vertex="1">
+          <mxGeometry height="22" relative="1" width="44" x="0.85" y="-18" as="geometry" />
+        </mxCell>
+        <mxCell id="discovery_stat_tracker" edge="1" parent="1" source="DiscoveryMode" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#5278A5;strokeWidth=2;dashed=1;exitX=0.5;exitY=0;entryX=1;entryY=0.5;" target="StatTracker" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="215" y="45" />
+              <mxPoint x="1645" y="45" />
+              <mxPoint x="1645" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="discovery_stat_tracker_label0" connectable="0" parent="discovery_stat_tracker" style="edgeLabel;html=1;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;align=center;" value="1" vertex="1">
+          <mxGeometry height="22" relative="1" width="36" x="-0.95" y="-16" as="geometry" />
+        </mxCell>
+        <mxCell id="discovery_stat_tracker_label1" connectable="0" parent="discovery_stat_tracker" style="edgeLabel;html=1;fontSize=15;fontStyle=1;labelBackgroundColor=#FFFFFF;align=center;" value="1" vertex="1">
+          <mxGeometry height="22" relative="1" width="36" x="0.95" y="-16" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
